@@ -48,6 +48,10 @@ logs/
 .DS_Store
 Thumbs.db
 
+# Backup and broken files
+*.backup
+*-broken.yml
+
 # Test / coverage
 .pytest_cache/
 .coverage

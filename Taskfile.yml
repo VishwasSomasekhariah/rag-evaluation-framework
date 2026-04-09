@@ -1,0 +1,246 @@
+version: '3'
+
+vars:
+  DATA_FILE: data/comparative_analysis.json
+  GROUND_TRUTH_FILE: data/ground_truth.json
+  RESULTS_DIR: results
+
+includes:
+  ragas:
+    taskfile: ./ragas/Taskfile.yml
+    dir: ./ragas
+  benchmark-qed:
+    taskfile: ./benchmark-qed/Taskfile.yml
+    dir: ./benchmark-qed
+  rag-checker:
+    taskfile: ./rag-checker/Taskfile.yml
+    dir: ./rag-checker
+  custom-comprehensive:
+    taskfile: ./custom-comprehensive/Taskfile.yml
+    dir: ./custom-comprehensive
+  trulens:
+    taskfile: ./trulens/Taskfile.yml
+    dir: ./trulens
+
+tasks:
+  # Main evaluation commands
+  evaluate-all:
+    desc: Run all RAG evaluation frameworks (both reference-based and reference-free)
+    deps:
+      - setup-results
+    cmds:
+      - echo "Starting comprehensive RAG evaluation suite..."
+      - task: ragas:evaluate-all
+      - task: benchmark-qed:evaluate-all
+      - task: rag-checker:evaluate-all
+      - task: trulens:evaluate-all
+      - task: custom-comprehensive:evaluate-all
+      - echo "All evaluations completed!"
+
+  evaluate-reference-based:
+    desc: Run only reference-based evaluations across all frameworks
+    deps:
+      - setup-results
+    cmds:
+      - echo "Running reference-based evaluations..."
+      - task: ragas:evaluate-reference-based
+      - task: benchmark-qed:evaluate-reference-based
+      - task: rag-checker:evaluate-reference-based
+      - task: trulens:evaluate-reference-based
+      - task: custom-comprehensive:evaluate-reference-based
+      - echo "Reference-based evaluations completed!"
+
+  evaluate-reference-free:
+    desc: Run only reference-free evaluations across all frameworks
+    deps:
+      - setup-results
+    cmds:
+      - echo "Running reference-free evaluations..."
+      - task: ragas:evaluate-reference-free
+      - task: benchmark-qed:evaluate-reference-free
+      - task: rag-checker:evaluate-reference-free
+      - task: trulens:evaluate-reference-free
+      - task: custom-comprehensive:evaluate-reference-free
+      - echo "Reference-free evaluations completed!"
+
+  # Individual framework evaluations
+  evaluate-ragas:
+    desc: Run only RAGAS evaluation
+    deps:
+      - setup-results
+    cmds:
+      - echo "Running RAGAS evaluation..."
+      - task: ragas:evaluate-all
+      - echo "RAGAS evaluation completed!"
+
+  evaluate-benchmark-qed:
+    desc: Run only BenchmarkQED evaluation
+    deps:
+      - setup-results
+    cmds:
+      - echo "Running BenchmarkQED evaluation..."
+      - task: benchmark-qed:evaluate-all
+      - echo "BenchmarkQED evaluation completed!"
+
+  evaluate-rag-checker:
+    desc: Run only RAGChecker evaluation
+    deps:
+      - setup-results
+    cmds:
+      - echo "Running RAGChecker evaluation..."
+      - task: rag-checker:evaluate-all
+      - echo "RAGChecker evaluation completed!"
+
+  evaluate-trulens:
+    desc: Run only TruLens evaluation
+    deps:
+      - setup-results
+    cmds:
+      - echo "Running TruLens evaluation..."
+      - task: trulens:evaluate-all
+      - echo "TruLens evaluation completed!"
+
+  evaluate-custom-comprehensive:
+    desc: Run only Custom Comprehensive evaluation
+    deps:
+      - setup-results
+    cmds:
+      - echo "Running Custom Comprehensive evaluation..."
+      - task: custom-comprehensive:evaluate-all
+      - echo "Custom Comprehensive evaluation completed!"
+
+  # Setup and utility tasks
+  setup-results:
+    desc: Setup results directory structure
+    cmds:
+      - mkdir -p results/ragas
+      - mkdir -p results/benchmark-qed
+      - mkdir -p results/rag-checker
+      - mkdir -p results/trulens
+      - mkdir -p results/custom-comprehensive
+      - mkdir -p results/aggregated
+      - mkdir -p results/aggregated/reference-based
+      - mkdir -p results/aggregated/reference-free
+      - mkdir -p results/aggregated/combined
+
+  validate-data:
+    desc: Validate input data file
+    cmds:
+      - uv run python scripts/validate_data.py --input data/properly_fixed_comparative_analysis_20250728_143743.json
+
+  # Aggregation commands
+  aggregate-results:
+    desc: Aggregate results from all evaluation frameworks
+    deps:
+      - aggregate-reference-based-results
+      - aggregate-reference-free-results
+    cmds:
+      - echo "Aggregating combined results..."
+      - uv run python scripts/aggregate_results.py --ragas-results results/ragas/ --benchmark-qed-results results/benchmark-qed/ --rag-checker-results results/rag-checker/ --trulens-results results/trulens/ --output results/aggregated/combined/evaluation_summary_$(date +%Y%m%d_%H%M%S).json
+      - echo "Combined results saved to results/aggregated/combined/"
+
+  aggregate-reference-based-results:
+    desc: Aggregate reference-based results
+    cmds:
+      - echo "Aggregating reference-based results..."
+      - uv run python scripts/aggregate_reference_based.py --results-dir results --output results/aggregated/reference-based/summary_$(date +%Y%m%d_%H%M%S).json
+
+  aggregate-reference-free-results:
+    desc: Aggregate reference-free results
+    cmds:
+      - echo "Aggregating reference-free results..."
+      - uv run python scripts/aggregate_reference_free.py --results-dir results --output results/aggregated/reference-free/summary_$(date +%Y%m%d_%H%M%S).json
+
+  status:
+    desc: Show evaluation framework status
+    cmds:
+      - echo "RAG Evaluation Framework Status"
+      - echo "================================"
+      - echo "Data file available"
+      - echo "Results dir results"
+      - task: validate-data
+
+  test-tools:
+    desc: Test all RAG evaluation tools accessibility
+    cmds:
+      - uv run python scripts/test_tools.py
+
+  test-ragas:
+    desc: Test RAGAS evaluation with 3 scenarios
+    deps:
+      - setup-results
+    cmds:
+      - uv run python scripts/test_ragas.py --input data/properly_fixed_comparative_analysis_20250728_143743.json --output results/ragas/test_result.json --limit 3
+
+  # Cleanup and maintenance
+  clean:
+    desc: Clean all generated results
+    cmds:
+      - rm -rf results/*
+      - echo "Results cleaned"
+
+  clean-ragas:
+    desc: Clean only RAGAS results
+    cmds:
+      - rm -rf results/ragas/*
+
+  clean-benchmark-qed:
+    desc: Clean only BenchmarkQED results
+    cmds:
+      - rm -rf results/benchmark-qed/*
+
+  clean-rag-checker:
+    desc: Clean only RAGChecker results
+    cmds:
+      - rm -rf results/rag-checker/*
+
+  clean-trulens:
+    desc: Clean only TruLens results
+    cmds:
+      - rm -rf results/trulens/*
+
+  clean-custom-comprehensive:
+    desc: Clean only Custom Comprehensive results
+    cmds:
+      - rm -rf results/custom-comprehensive/*
+
+  help:
+    desc: Show available commands
+    cmds:
+      - echo "RAG Evaluation Framework Commands"
+      - echo "================================="
+      - echo ""
+      - echo "Main Evaluation Commands"
+      - echo "  task evaluate-all              - Run all evaluations (reference-based + reference-free)"
+      - echo "  task evaluate-reference-based  - Run only reference-based evaluations"
+      - echo "  task evaluate-reference-free   - Run only reference-free evaluations"
+      - echo ""
+      - echo "Individual Framework Commands"
+      - echo "  task evaluate-ragas            - Run only RAGAS evaluation"
+      - echo "  task evaluate-benchmark-qed    - Run only BenchmarkQED evaluation"
+      - echo "  task evaluate-rag-checker      - Run only RAGChecker evaluation"
+      - echo "  task evaluate-trulens          - Run only TruLens evaluation"
+      - echo ""
+      - echo "Aggregation Commands"
+      - echo "  task aggregate-results                - Aggregate all results"
+      - echo "  task aggregate-reference-based-results - Aggregate reference-based results"
+      - echo "  task aggregate-reference-free-results  - Aggregate reference-free results"
+      - echo ""
+      - echo "Utility Commands"
+      - echo "  task status                     - Show framework status"
+      - echo "  task validate-data             - Validate input data"
+      - echo "  task test-tools                - Test all evaluation tools accessibility"
+      - echo "  task test-ragas                - Test RAGAS with 3 scenarios"
+      - echo ""
+      - echo "Cleanup Commands"
+      - echo "  task clean                     - Clean all results"
+      - echo "  task clean-ragas               - Clean only RAGAS results"
+      - echo "  task clean-benchmark-qed       - Clean only BenchmarkQED results"
+      - echo "  task clean-rag-checker         - Clean only RAGChecker results"
+      - echo "  task clean-trulens             - Clean only TruLens results"
+      - echo ""
+      - echo "  task help                      - Show this help"
+
+  default:
+    cmds:
+      - task: help
