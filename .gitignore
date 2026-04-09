@@ -61,6 +61,7 @@ documentation_proofs/
 # Large archived files exceeding GitHub limits
 data/archived/comparative_analysis_20260205_211843.json
 data/archived/properly_fixed_comparative_analysis_20260223_035514.json
+data/archived/properly_fixed_comparative_analysis_20260202_213828.json
 
 # Compiled binaries
 bin/
