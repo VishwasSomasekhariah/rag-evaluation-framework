@@ -1,0 +1,68 @@
+[project]
+name = "rag-evaluation-framework"
+version = "0.1.0"
+description = "Comprehensive RAG evaluation framework with RAGAS, BenchmarkQED, RAGChecker, and TruLens"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    # Core dependencies
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "pyyaml>=6.0.0",
+    "click>=8.0.0",
+    "rich>=13.0.0",
+    "plotly>=5.0.0",
+    "jinja2>=3.0.0",
+    # RAGAS Python SDK dependencies
+    "ragas>=0.1.0",
+    "datasets>=2.14.0",
+    "langchain>=0.1.0",
+    "langchain-openai>=0.1.0",
+    "langchain-huggingface>=0.0.1",
+    "langchain-community>=0.3.0",
+    "openai>=1.0.0",
+    "claude-agent-sdk>=0.1.25",
+    "python-dotenv>=1.0.0",
+    # Additional ML/NLP dependencies that RAGAS might need
+    "transformers>=4.30.0",
+    "torch>=2.0.0",
+    "sentence-transformers>=2.2.0",
+    "huggingface-hub>=0.16.0",
+    # RAG evaluation frameworks
+    "ragchecker>=0.1.9",
+    "refchecker>=0.2.17",
+    "trulens-eval>=2.1.0",
+    "trulens-providers-openai>=2.1.0",
+    # TruLens reference-based evaluation dependencies
+    "bert-score>=0.3.13,<0.4.0",
+    "evaluate>=0.4.0",
+    "rouge-score>=0.1.2",
+    "absl-py>=2.0.0",
+    "openpyxl>=3.1.5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "mypy>=1.0.0",
+    "ruff>=0.1.0",
+]
+
+# Tool configurations for CLI tools (will be installed via uv tool)
+# These are installed separately via: uv tool install benchmark-qed
+# and: uv tool install ragchecker
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ragas", "benchmark-qed", "rag-checker", "scripts"]
+
+[tool.uv]
+dev-dependencies = []
+
+# UV tool installations - these will be available as CLI commands
+[tool.uv.sources]
+# These tools will be installed in the UV environment but available as CLI commands
