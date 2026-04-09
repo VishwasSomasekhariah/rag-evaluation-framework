@@ -58,6 +58,17 @@ Thumbs.db
 # Research artifacts
 documentation_proofs/
 
+# Compiled binaries
+bin/
+
+# Loose debug/research scripts
+debug_trulens.py
+investigate_correctness.py
+research_trulens.py
+show_enriched_gt.py
+test_enriched_gt.py
+test_trulens_single.py
+
 # Test / coverage
 .pytest_cache/
 .coverage
