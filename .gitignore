@@ -55,6 +55,9 @@ Thumbs.db
 *.backup
 *-broken.yml
 
+# Research artifacts
+documentation_proofs/
+
 # Test / coverage
 .pytest_cache/
 .coverage

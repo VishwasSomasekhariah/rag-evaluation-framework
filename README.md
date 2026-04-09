@@ -188,6 +188,10 @@ export OPENAI_API_KEY="your-openai-api-key"
 export ANTHROPIC_API_KEY="your-anthropic-key"  # If using Claude
 ```
 
+## Sample Test Application
+
+The evaluation data in this framework was generated using [HelloWorldApp](https://github.com/VishwasSomasekhariah/HelloWorldApp), a C# application designed specifically for testing RAG systems that use tree-sitters and LSP servers. It serves as a controlled benchmark target with well-defined architecture and known ground truth.
+
 ## Input Data Format
 
 The framework expects JSON data from comparative analysis:
@@ -257,3 +261,4 @@ uv run python -c "import ragas, datasets, langchain, openai; print('All imports 
 - [Task Documentation](https://taskfile.dev/)
 - [BenchmarkQED](https://github.com/microsoft/benchmark-qed)
 - [RAGChecker](https://github.com/amazon-science/RAGChecker)
+- [HelloWorldApp](https://github.com/VishwasSomasekhariah/HelloWorldApp) — sample test application used for benchmarking
