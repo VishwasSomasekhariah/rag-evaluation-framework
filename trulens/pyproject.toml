@@ -1,0 +1,20 @@
+[project]
+name = "rag-eval-trulens"
+version = "0.1.0"
+description = "TruLens evaluation module"
+requires-python = ">=3.11"
+dependencies = [
+    "trulens-eval==2.1.1",
+    "trulens-providers-openai==2.1.1",
+    "litellm==1.74.9.post1",
+    "openai==1.97.1",
+    "pandas==2.3.1",
+    "numpy==2.3.2",
+    "bert-score==0.3.13",
+    "evaluate==0.4.5",
+    "rouge-score==0.1.2",
+    "absl-py==2.3.1",
+    "openpyxl==3.1.5",
+    "langchain==0.3.27",
+]
+

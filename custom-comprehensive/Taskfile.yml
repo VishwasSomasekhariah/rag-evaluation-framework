@@ -1,0 +1,66 @@
+version: '3'
+
+vars:
+  DATA_FILE: '{{.ROOT_DIR}}/data/comparative_analysis.json'
+  GROUND_TRUTH_FILE: '{{.ROOT_DIR}}/data/ground_truth.json'
+  RESULTS_DIR: '{{.ROOT_DIR}}/results/custom-comprehensive'
+  TIMESTAMP: '{{now | date "20060102_150405"}}'
+
+tasks:
+  # Main evaluation tasks
+  evaluate-all:
+    desc: Run custom agentic RAG evaluation framework
+    cmds:
+      - echo "Custom Agentic RAG - Starting evaluation..."
+      - task: evaluate-agentic-rag
+      - echo "Custom Agentic RAG - Evaluation completed"
+
+  evaluate-agentic-rag:
+    desc: Run complete agentic RAG evaluation with custom metrics
+    cmds:
+      - echo "Starting Agentic RAG Evaluation Framework"
+      - echo "Custom metrics - accuracy, faithfulness, precision and recall for agentic workflows"
+      - task: evaluate-reference-based
+
+  evaluate-reference-based:
+    desc: Run custom comprehensive reference-based evaluation (with ground truth)
+    cmds:
+      - echo "Custom Comprehensive - Running reference-based evaluation..."
+      - echo "Using expert ground truth for agentic RAG workflow analysis"
+      - cd {{.ROOT_DIR}} && uv run python custom-comprehensive/agentic_rag_evaluator.py --comparative-data {{.DATA_FILE}} --ground-truth {{.GROUND_TRUTH_FILE}} --output {{.RESULTS_DIR}}/agentic_evaluation_{{.TIMESTAMP}}.json
+
+  evaluate-reference-free:
+    desc: Run custom comprehensive reference-free evaluation (without ground truth)
+    cmds:
+      - echo "Custom Comprehensive - Running reference-free evaluation..."
+      - echo "Using AI responses for comprehensive analysis without ground truth"
+      - cd {{.ROOT_DIR}} && uv run python custom-comprehensive/custom_reference_free.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/reference_free_{{.TIMESTAMP}}.json --approaches vector,cpg,comprehensive
+
+  combine-results:
+    desc: Combine reference-based and reference-free custom comprehensive results
+    cmds:
+      - echo "Custom Comprehensive - Combining evaluation results..."
+      - cd {{.ROOT_DIR}} && uv run python custom-comprehensive/combine_custom_results.py --results-dir {{.RESULTS_DIR}} --output {{.RESULTS_DIR}}/combined_{{.TIMESTAMP}}.json
+
+  # Utility tasks
+  status:
+    desc: Show custom comprehensive module status
+    cmds:
+      - echo "Custom Comprehensive Evaluation Framework Status"
+      - echo "=============================================="
+      - echo "Data file {{.DATA_FILE}}"
+      - echo "Results directory {{.RESULTS_DIR}}"
+      - echo "Framework ready for evaluation"
+
+  validate-setup:
+    desc: Validate agentic RAG evaluation setup and dependencies
+    cmds:
+      - echo "Validating agentic RAG evaluation setup..."
+      - cd {{.ROOT_DIR}} && uv run python -c "import json, re; print('All dependencies available')"
+      - echo "Agentic RAG Evaluator ready"
+
+  clean-results:
+    desc: Clean custom comprehensive results
+    cmds:
+      - rm -rf {{.RESULTS_DIR}}/*
+      - echo "Custom comprehensive results cleaned"

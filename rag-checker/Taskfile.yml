@@ -1,0 +1,103 @@
+version: '3'
+
+vars:
+  DATA_FILE: '{{.ROOT_DIR}}/data/comparative_analysis.json'
+  GROUND_TRUTH_FILE: '{{.ROOT_DIR}}/data/ground_truth.json'
+  RESULTS_DIR: '{{.ROOT_DIR}}/results/rag-checker'
+  TIMESTAMP: '{{now | date "20060102_150405"}}'
+
+tasks:
+  # Main evaluation commands
+  evaluate-all:
+    desc: "Run both reference-based and reference-free RAGChecker evaluations"
+    cmds:
+      - echo "RAGChecker - Starting comprehensive evaluation..."
+      - task: evaluate-reference-based
+      - task: evaluate-reference-free
+      - task: combine-results
+      - echo "RAGChecker - All evaluations completed"
+
+  evaluate-reference-based:
+    desc: "Run RAGChecker reference-based evaluation"
+    cmds:
+      - echo "RAGChecker - Running reference-based evaluation..."
+      - echo "Using expert ground truth responses for hallucination detection and factual consistency"
+      - cd {{.ROOT_DIR}}/rag-checker && PYTHONPATH={{.ROOT_DIR}} uv run python rag_checker_reference_based.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/reference_based_{{.TIMESTAMP}}.json --ground-truth {{.GROUND_TRUTH_FILE}} --approaches vector,cpg,hybrid
+      - echo "RAGChecker - Reference-based evaluation completed"
+
+  evaluate-reference-free:
+    desc: "Run RAGChecker reference-free evaluation"
+    cmds:
+      - echo "RAGChecker - Running reference-free evaluation..."
+      - echo "Using faithfulness, hallucination detection, and self-knowledge metrics"
+      - cd {{.ROOT_DIR}}/rag-checker && PYTHONPATH={{.ROOT_DIR}} uv run python rag_checker_reference_free_new.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/reference_free_{{.TIMESTAMP}}.json --metrics faithfulness,hallucination,self_knowledge
+      - echo "RAGChecker - Reference-free evaluation completed"
+
+  # Utility tasks
+  combine-results:
+    desc: "Combine reference-based and reference-free RAGChecker results"
+    cmds:
+      - echo "RAGChecker - Combining evaluation results..."
+      - cd {{.ROOT_DIR}}/rag-checker && PYTHONPATH={{.ROOT_DIR}} uv run python combine_rag_checker_results.py --reference-based {{.RESULTS_DIR}}/reference_based_{{.TIMESTAMP}}.json --reference-free {{.RESULTS_DIR}}/reference_free_{{.TIMESTAMP}}.json --output {{.RESULTS_DIR}}/combined_results_{{.TIMESTAMP}}.json
+      - echo "RAGChecker - Results combined successfully"
+
+  validate-setup:
+    desc: "Validate RAGChecker setup and dependencies"
+    cmds:
+      - echo "RAGChecker - Validating setup..."
+      - cd {{.ROOT_DIR}}/rag-checker && uv run python -c "import ragchecker; print('RAGChecker validation - UV environment ready')"
+      - echo "RAGChecker - Setup validation completed"
+
+  # Individual evaluation types for debugging
+  evaluate-hallucination:
+    desc: "Run only hallucination detection"
+    cmds:
+      - cd {{.ROOT_DIR}}/rag-checker && PYTHONPATH={{.ROOT_DIR}} uv run python rag_checker_single_metric.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/hallucination_{{.TIMESTAMP}}.json --metric hallucination_detection
+
+  evaluate-factual-consistency:
+    desc: "Run only factual consistency check"
+    cmds:
+      - cd {{.ROOT_DIR}}/rag-checker && PYTHONPATH={{.ROOT_DIR}} uv run python rag_checker_single_metric.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/factual_consistency_{{.TIMESTAMP}}.json --metric factual_consistency
+
+  evaluate-self-consistency:
+    desc: "Run only self-consistency check"
+    cmds:
+      - cd {{.ROOT_DIR}}/rag-checker && PYTHONPATH={{.ROOT_DIR}} uv run python rag_checker_single_metric.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/self_consistency_{{.TIMESTAMP}}.json --metric self_consistency
+
+  # Advanced evaluation modes
+  evaluate-cross-approach:
+    desc: "Run cross-approach consistency analysis"
+    cmds:
+      - echo "RAGChecker - Running cross-approach consistency analysis..."
+      - cd {{.ROOT_DIR}}/rag-checker && PYTHONPATH={{.ROOT_DIR}} uv run python rag_checker_cross_approach.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/cross_approach_consistency_{{.TIMESTAMP}}.json --approaches vector,cpg,hybrid
+      - echo "RAGChecker - Cross-approach analysis completed"
+
+  evaluate-temporal-consistency:
+    desc: "Run temporal consistency analysis across different runs"
+    cmds:
+      - echo "RAGChecker - Running temporal consistency analysis..."
+      - cd {{.ROOT_DIR}}/rag-checker && PYTHONPATH={{.ROOT_DIR}} uv run python rag_checker_temporal.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/temporal_consistency_{{.TIMESTAMP}}.json
+      - echo "RAGChecker - Temporal consistency analysis completed"
+
+  # Cleanup
+  clean-results:
+    desc: "Clean RAGChecker results"
+    cmds:
+      - rm -rf {{.RESULTS_DIR}}/*
+      - echo "RAGChecker - Cleaned results"
+
+  # Status and debugging
+  status:
+    desc: "Show RAGChecker module status"
+    cmds:
+      - echo "RAGChecker Module Status"
+      - echo "========================"
+      - echo "Data file - {{.DATA_FILE}}"
+      - echo "Results dir - {{.RESULTS_DIR}}"
+      - echo "Using UV environment from parent project"
+      - echo "Timestamp - {{.TIMESTAMP}}"
+      - echo ""
+      - echo "Available evaluation types"
+      - echo "  Reference-based - hallucination_detection, factual_consistency, claim_verification, context_alignment, source_attribution"
+      - echo "  Reference-free - self_consistency, logical_coherence, internal_contradiction, response_plausibility, confidence_estimation"
+      - echo "  Advanced - cross_approach_consistency, temporal_consistency"

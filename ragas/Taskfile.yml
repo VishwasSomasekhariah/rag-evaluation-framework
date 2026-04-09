@@ -1,0 +1,74 @@
+version: '3'
+
+vars:
+  DATA_FILE: '{{.ROOT_DIR}}/data/comparative_analysis.json'
+  GROUND_TRUTH_FILE: '{{.ROOT_DIR}}/data/ground_truth.json'
+  RESULTS_DIR: '{{.ROOT_DIR}}/results/ragas'
+  TIMESTAMP: '{{now | date "20060102_150405"}}'
+
+tasks:
+  # Main evaluation commands
+  evaluate-all:
+    desc: Run both reference-based and reference-free RAGAS evaluations
+    cmds:
+      - echo "RAGAS - Starting comprehensive evaluation..."
+      - task: evaluate-reference-based
+      - task: evaluate-reference-free
+      - task: combine-results
+      - echo "RAGAS - All evaluations completed"
+
+  evaluate-reference-based:
+    desc: Run RAGAS reference-based evaluation (with ground truth)
+    cmds:
+      - echo "RAGAS - Running reference-based evaluation..."
+      - echo "Using expert ground truth responses for answer correctness evaluation"
+      - cd {{.ROOT_DIR}}/ragas && PYTHONPATH={{.ROOT_DIR}} uv run python ragas_reference_based.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/reference_based_{{.TIMESTAMP}}.json --ground-truth {{.GROUND_TRUTH_FILE}} --metrics answer_correctness,factual_correctness,context_recall,context_precision,context_entity_recall,noise_sensitivity
+      - echo "RAGAS - Reference-based evaluation completed"
+
+  evaluate-reference-free:
+    desc: Run RAGAS reference-free evaluation (without ground truth)
+    cmds:
+      - echo "RAGAS - Running reference-free evaluation..."
+      - echo "Using AI responses and contexts for native RAGAS reference-free metrics"
+      - cd {{.ROOT_DIR}}/ragas && PYTHONPATH={{.ROOT_DIR}} uv run python ragas_reference_free.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/reference_free_{{.TIMESTAMP}}.json --metrics answer_relevancy,faithfulness,response_groundedness,context_relevance,context_precision_ref_free,rubrics_quality,answer_coherence,answer_consistency,harmfulness
+      - echo "RAGAS - Reference-free evaluation completed"
+
+
+  # Utility tasks
+  combine-results:
+    desc: Combine reference-based and reference-free RAGAS results
+    cmds:
+      - echo "RAGAS - Combining evaluation results..."
+      - cd {{.ROOT_DIR}}/ragas && PYTHONPATH={{.ROOT_DIR}} uv run python combine_ragas_results.py --reference-based {{.RESULTS_DIR}}/reference_based_{{.TIMESTAMP}}.json --reference-free {{.RESULTS_DIR}}/reference_free_{{.TIMESTAMP}}.json --output {{.RESULTS_DIR}}/combined_results_{{.TIMESTAMP}}.json
+      - echo "RAGAS - Results combined successfully"
+
+  validate-setup:
+    desc: Validate RAGAS setup and dependencies
+    cmds:
+      - echo "RAGAS - Validating setup..."
+      - cd {{.ROOT_DIR}}/ragas && uv run python -c "import ragas; print('RAGAS version:', ragas.__version__)"
+      - cd {{.ROOT_DIR}}/ragas && uv run python -c "from ragas.metrics import answer_relevancy, context_precision, answer_correctness, faithfulness; print('All metrics imported successfully')"
+      - echo "RAGAS - Setup validation completed"
+
+  # Cleanup
+  clean-results:
+    desc: Clean RAGAS results
+    cmds:
+      - rm -rf {{.RESULTS_DIR}}/*
+      - echo "RAGAS - Cleaned results"
+
+  # Status and debugging
+  status:
+    desc: Show RAGAS module status
+    cmds:
+      - echo "RAGAS Module Status"
+      - echo "==================="
+      - echo "Data file configured"
+      - echo "Results dir configured"
+      - echo "Timestamp configured"
+      - echo ""
+      - echo "Available evaluation types"
+      - echo "  Reference-based - answer_correctness, factual_correctness, context_recall, context_precision, context_entity_recall, noise_sensitivity"
+      - echo "  Reference-free (legacy)  - answer_relevancy, faithfulness"
+      - echo "  Reference-free (0.4.x)  - response_groundedness, context_relevance, context_precision_ref_free, rubrics_quality"
+      - echo "  Custom                   - answer_coherence, answer_consistency, harmfulness, maliciousness"

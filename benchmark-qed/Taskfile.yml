@@ -1,0 +1,92 @@
+version: '3'
+
+vars:
+  DATA_FILE: '{{.ROOT_DIR}}/data/comparative_analysis.json'
+  GROUND_TRUTH_FILE: '{{.ROOT_DIR}}/data/ground_truth.json'
+  RESULTS_DIR: '{{.ROOT_DIR}}/results/benchmark-qed'
+  TIMESTAMP: '{{now | date "20060102_150405"}}'
+
+tasks:
+  # Main evaluation commands
+  evaluate-all:
+    desc: "Run both reference-based and reference-free BenchmarkQED evaluations"
+    cmds:
+      - echo "BenchmarkQED - Starting comprehensive evaluation..."
+      - task: evaluate-reference-based
+      - task: evaluate-reference-free
+      - task: combine-results
+      - echo "BenchmarkQED - All evaluations completed"
+
+  evaluate-reference-based:
+    desc: "Run BenchmarkQED reference-based evaluation"
+    cmds:
+      - echo "BenchmarkQED - Running reference-based evaluation..."
+      - echo "Using expert ground truth responses for reference-based evaluation"
+      - echo "WARNING - This evaluation may take several hours due to LLM API calls + Claude fallback"
+      - cd {{.ROOT_DIR}} && timeout 36000 uv run python benchmark-qed/benchmark_qed_reference_based.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/reference_based_{{.TIMESTAMP}}.json --ground-truth {{.GROUND_TRUTH_FILE}} --approaches vector,cpg,hybrid
+      - echo "BenchmarkQED - Reference-based evaluation completed"
+
+  evaluate-reference-free:
+    desc: "Run BenchmarkQED reference-free evaluation"
+    cmds:
+      - echo "BenchmarkQED - Running reference-free evaluation..."
+      - echo "Using AI responses for quality assessment without ground truth"
+      - cd {{.ROOT_DIR}} && uv run python benchmark-qed/benchmark_qed_reference_free.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/reference_free_{{.TIMESTAMP}}.json --metrics response_completeness,response_clarity,logical_coherence,response_plausibility,self_consistency
+      - echo "BenchmarkQED - Reference-free evaluation completed"
+
+  # Utility tasks
+  combine-results:
+    desc: "Combine reference-based and reference-free BenchmarkQED results"
+    cmds:
+      - echo "BenchmarkQED - Combining evaluation results..."
+      - cd {{.ROOT_DIR}} && uv run python benchmark-qed/combine_benchmark_qed_results.py --reference-based {{.RESULTS_DIR}}/reference_based_{{.TIMESTAMP}}.json --reference-free {{.RESULTS_DIR}}/reference_free_{{.TIMESTAMP}}.json --output {{.RESULTS_DIR}}/combined_results_{{.TIMESTAMP}}.json
+      - echo "BenchmarkQED - Results combined successfully"
+
+  validate-setup:
+    desc: "Validate BenchmarkQED setup and dependencies"
+    cmds:
+      - echo "BenchmarkQED - Validating setup..."
+      - cd {{.ROOT_DIR}} && uv run python -c "print('BenchmarkQED validation - UV environment ready')"
+      - echo "BenchmarkQED - Setup validation completed"
+
+  # Individual evaluation types for debugging
+  evaluate-retrieval-metrics:
+    desc: "Run only retrieval-based metrics"
+    cmds:
+      - cd {{.ROOT_DIR}} && uv run python benchmark-qed/benchmark_qed_single_type.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/retrieval_metrics_{{.TIMESTAMP}}.json --evaluation-type retrieval --metrics retrieval_precision,retrieval_recall,retrieval_f1
+
+  evaluate-response-quality:
+    desc: "Run only response quality metrics"
+    cmds:
+      - cd {{.ROOT_DIR}} && uv run python benchmark-qed/benchmark_qed_single_type.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/response_quality_{{.TIMESTAMP}}.json --evaluation-type response_quality --metrics response_completeness,response_clarity,response_coherence
+
+  evaluate-comparative:
+    desc: "Run comparative analysis across Vector/CPG/Hybrid approaches"
+    cmds:
+      - echo "BenchmarkQED - Running comparative analysis..."
+      - cd {{.ROOT_DIR}} && uv run python benchmark-qed/benchmark_qed_comparative.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/comparative_analysis_{{.TIMESTAMP}}.json --compare-approaches vector,cpg,hybrid
+      - echo "BenchmarkQED - Comparative analysis completed"
+
+  # Cleanup
+  clean-results:
+    desc: "Clean BenchmarkQED results"
+    cmds:
+      - rm -rf {{.RESULTS_DIR}}/*
+      - echo "BenchmarkQED - Cleaned results"
+
+  # Status and debugging
+  status:
+    desc: "Show BenchmarkQED module status"
+    cmds:
+      - echo "BenchmarkQED Module Status"
+      - echo "==========================="
+      - echo "Data file - {{.DATA_FILE}}"
+      - echo "Results dir - {{.RESULTS_DIR}}"
+      - echo "Using UV environment from parent project"
+      - echo "Using UV project dependencies"
+      - echo "Timestamp - {{.TIMESTAMP}}"
+      - echo ""
+      - echo "Available evaluation types"
+      - echo "  Reference-based - retrieval_precision, retrieval_recall, retrieval_f1, context_coverage, information_density"
+      - echo "  Reference-free - response_completeness, response_clarity, response_coherence, query_understanding, answer_quality"
+      - echo "  Comparative - Cross-approach analysis (Vector vs CPG vs Hybrid)"

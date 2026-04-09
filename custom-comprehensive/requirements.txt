@@ -1,0 +1,10 @@
+# Custom Comprehensive Evaluation Framework Dependencies
+# These will be managed by the main UV project
+
+# Core dependencies (already in main pyproject.toml)
+# pandas>=1.5.0
+# numpy>=1.24.0
+# openai>=1.0.0
+
+# Additional dependencies for custom comprehensive evaluation
+# Add any specific dependencies here as needed

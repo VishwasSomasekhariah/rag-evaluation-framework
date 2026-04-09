@@ -1,0 +1,87 @@
+version: '3'
+
+vars:
+  DATA_FILE: '{{.ROOT_DIR}}/data/comparative_analysis.json'
+  GROUND_TRUTH_FILE: '{{.ROOT_DIR}}/data/ground_truth.json'
+  RESULTS_DIR: '{{.ROOT_DIR}}/results/trulens'
+  TIMESTAMP: '{{now | date "20060102_150405"}}'
+
+tasks:
+  # Main evaluation commands
+  evaluate-all:
+    desc: "Run both TruLens reference-free and reference-based evaluations"
+    cmds:
+      - echo "TruLens - Starting evaluation..."
+      - task: evaluate-reference-free
+      - task: evaluate-reference-based
+      - echo "TruLens - All evaluations completed"
+
+  evaluate-reference-free:
+    desc: "Run TruLens reference-free evaluation with 10 comprehensive metrics"
+    cmds:
+      - echo "TruLens - Running reference-free evaluation..."
+      - echo "Using 10 LLM-as-judge metrics - groundedness, answer_relevance, context_relevance, correctness, helpfulness, coherence, conciseness, comprehensiveness, harmfulness, sentiment"
+      - cd {{.ROOT_DIR}}/trulens && PYTHONPATH={{.ROOT_DIR}} uv run python trulens_reference_free.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/reference_free_{{.TIMESTAMP}}.json
+      - echo "TruLens - Reference-free evaluation completed"
+
+  evaluate-reference-based:
+    desc: "Run TruLens reference-based evaluation with ground truth comparison"
+    cmds:
+      - echo "TruLens - Running reference-based evaluation..."
+      - echo "Using ground truth comparison metrics - agreement_measure, bert_score, bleu, rouge"
+      - cd {{.ROOT_DIR}}/trulens && PYTHONPATH={{.ROOT_DIR}} uv run python trulens_reference_based.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/reference_based_{{.TIMESTAMP}}.json --ground-truth {{.GROUND_TRUTH_FILE}}
+      - echo "TruLens - Reference-based evaluation completed"
+
+  # Utility tasks
+  validate-setup:
+    desc: "Validate TruLens setup and dependencies"
+    cmds:
+      - echo "TruLens - Validating setup..."
+      - cd {{.ROOT_DIR}}/trulens && uv run python -c "from trulens_eval.feedback.provider import OpenAI; print('TruLens OpenAI provider ready')"
+      - echo "TruLens - Setup validation completed"
+
+  # Individual metric evaluation for debugging
+  evaluate-groundedness:
+    desc: "Run only groundedness evaluation"
+    cmds:
+      - echo "TruLens - Running groundedness evaluation..."
+      - cd {{.ROOT_DIR}}/trulens && PYTHONPATH={{.ROOT_DIR}} uv run python trulens_reference_free.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/groundedness_{{.TIMESTAMP}}.json --metrics groundedness
+      - echo "TruLens - Groundedness evaluation completed"
+
+  evaluate-relevance:
+    desc: "Run only relevance metrics"
+    cmds:
+      - echo "TruLens - Running relevance evaluation..."
+      - cd {{.ROOT_DIR}}/trulens && PYTHONPATH={{.ROOT_DIR}} uv run python trulens_reference_free.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/relevance_{{.TIMESTAMP}}.json --metrics answer_relevance,context_relevance
+      - echo "TruLens - Relevance evaluation completed"
+
+  evaluate-quality:
+    desc: "Run quality metrics (correctness, helpfulness, coherence)"
+    cmds:
+      - echo "TruLens - Running quality evaluation..."
+      - cd {{.ROOT_DIR}}/trulens && PYTHONPATH={{.ROOT_DIR}} uv run python trulens_reference_free.py --input {{.DATA_FILE}} --output {{.RESULTS_DIR}}/quality_{{.TIMESTAMP}}.json --metrics correctness,helpfulness,coherence
+      - echo "TruLens - Quality evaluation completed"
+
+  # Cleanup
+  clean-results:
+    desc: "Clean TruLens results"
+    cmds:
+      - rm -rf {{.RESULTS_DIR}}/*
+      - echo "TruLens - Cleaned results"
+
+  # Status and debugging
+  status:
+    desc: "Show TruLens module status"
+    cmds:
+      - echo "TruLens Module Status"
+      - echo "====================="
+      - echo "Data file - {{.DATA_FILE}}"
+      - echo "Results dir - {{.RESULTS_DIR}}"
+      - echo "Using UV environment from parent project"
+      - echo "Timestamp - {{.TIMESTAMP}}" 
+      - echo ""
+      - echo "Available evaluation types:"
+      - echo "  Reference-Free (11 metrics) - groundedness, answer_relevance, context_relevance, correctness, helpfulness, coherence, conciseness, comprehensiveness, harmfulness, sentiment, qs_relevance"
+      - echo "  Reference-Based (4 metrics) - agreement_measure, bert_score, bleu, rouge"
+      - echo ""
+      - echo "TruLens supports both LLM-as-judge (reference-free) and ground truth comparison (reference-based) evaluation"
