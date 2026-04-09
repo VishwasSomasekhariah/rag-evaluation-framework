@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "timestamp": "2025-07-29T17:03:25.553711",
+    "evaluation_type": "reference_based",
+    "framework": "rag_checker",
+    "tool_version": "CLI",
+    "total_scenarios": 37
+  },
+  "approach_results": {
+    "vector": {
+      "status": "error",
+      "error": "Evaluation timed out"
+    },
+    "cpg": {
+      "status": "error",
+      "error": "Evaluation timed out"
+    },
+    "comprehensive": {
+      "status": "error",
+      "error": "Evaluation timed out"
+    }
+  },
+  "summary": {
+    "approaches_evaluated": 0,
+    "approaches_failed": 3,
+    "tool_used": "ragchecker-cli",
+    "evaluation_method": "reference_based_factual_verification"
+  }
+}

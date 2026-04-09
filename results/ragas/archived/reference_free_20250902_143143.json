@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "timestamp": "2025-09-02T14:31:48.030226",
+    "evaluation_type": "reference_free",
+    "framework": "ragas",
+    "metrics_evaluated": [
+      "answer_relevancy",
+      "faithfulness",
+      "multimodal_faithfulness",
+      "multimodal_relevance",
+      "summarization_score",
+      "context_utilization",
+      "response_relevancy",
+      "topic_adherence",
+      "aspect_critic",
+      "simple_criteria"
+    ],
+    "total_scenarios": 90
+  },
+  "approach_results": {
+    "vector": {
+      "status": "error",
+      "dataset_size": 90,
+      "metrics": {}
+    },
+    "cpg": {
+      "status": "error",
+      "dataset_size": 90,
+      "metrics": {}
+    },
+    "hybrid": {
+      "status": "error",
+      "dataset_size": 90,
+      "metrics": {}
+    }
+  },
+  "summary": {
+    "approaches_evaluated": 0,
+    "approaches_failed": 3,
+    "metric_comparison": {},
+    "best_performing_approach": {}
+  }
+}

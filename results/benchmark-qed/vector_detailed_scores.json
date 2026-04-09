@@ -1,0 +1,1977 @@
+[
+  {
+    "question": "Analyze the overall architecture of the HelloWorldApp. What are the main components and how do they ...",
+    "trials": {
+      "trial_0": {
+        "correctness": 8.0,
+        "completeness": 5.0
+      },
+      "trial_1": {
+        "correctness": 8.0,
+        "completeness": 6.0
+      },
+      "trial_2": {
+        "correctness": 8.0,
+        "completeness": 6.0
+      },
+      "trial_3": {
+        "correctness": 8.0,
+        "completeness": 6.0
+      }
+    },
+    "average": {
+      "correctness": 8.0,
+      "completeness": 5.75
+    }
+  },
+  {
+    "question": "Find all classes in the HelloWorldApp that implement specific design patterns like Factory, Observer...",
+    "trials": {
+      "trial_0": {
+        "correctness": 7.0,
+        "completeness": 5.0
+      },
+      "trial_1": {
+        "correctness": 9.0,
+        "completeness": 6.0
+      },
+      "trial_2": {
+        "correctness": 7.0,
+        "completeness": 5.0
+      },
+      "trial_3": {
+        "correctness": 7.0,
+        "completeness": 6.0
+      }
+    },
+    "average": {
+      "correctness": 7.5,
+      "completeness": 5.5
+    }
+  },
+  {
+    "question": "What are the dependencies and relationships between different classes in the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 6.0,
+        "completeness": 4.0
+      },
+      "trial_1": {
+        "correctness": 4.0,
+        "completeness": 4.0
+      },
+      "trial_2": {
+        "correctness": 6.0,
+        "completeness": 4.0
+      },
+      "trial_3": {
+        "correctness": 5.0,
+        "completeness": 4.0
+      }
+    },
+    "average": {
+      "correctness": 5.25,
+      "completeness": 4.0
+    }
+  },
+  {
+    "question": "Analyze the class hierarchy and inheritance structure in the HelloWorldApp.",
+    "trials": {
+      "trial_0": {
+        "correctness": 7.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 4.0,
+        "completeness": 4.0
+      }
+    },
+    "average": {
+      "correctness": 5.5,
+      "completeness": 3.25
+    }
+  },
+  {
+    "question": "What are the key methods in the HelloWorldApp and their cyclomatic complexity?",
+    "trials": {
+      "trial_0": {
+        "correctness": 3.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 4.0,
+        "completeness": 4.0
+      },
+      "trial_2": {
+        "correctness": 4.0,
+        "completeness": 4.0
+      },
+      "trial_3": {
+        "correctness": 3.0,
+        "completeness": 4.0
+      }
+    },
+    "average": {
+      "correctness": 3.5,
+      "completeness": 3.75
+    }
+  },
+  {
+    "question": "What is the core business logic of the HelloWorldApp? How do the workers coordinate?",
+    "trials": {
+      "trial_0": {
+        "correctness": 8.0,
+        "completeness": 5.0
+      },
+      "trial_1": {
+        "correctness": 8.0,
+        "completeness": 4.0
+      },
+      "trial_2": {
+        "correctness": 8.0,
+        "completeness": 4.0
+      },
+      "trial_3": {
+        "correctness": 6.0,
+        "completeness": 4.0
+      }
+    },
+    "average": {
+      "correctness": 7.5,
+      "completeness": 4.25
+    }
+  },
+  {
+    "question": "Trace the data flow through the HelloWorldApp from Manager to Workers.",
+    "trials": {
+      "trial_0": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 6.0,
+        "completeness": 4.0
+      },
+      "trial_2": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 6.0,
+        "completeness": 4.0
+      }
+    },
+    "average": {
+      "correctness": 5.75,
+      "completeness": 3.5
+    }
+  },
+  {
+    "question": "How do the workers communicate with the Manager in the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 8.0,
+        "completeness": 4.0
+      },
+      "trial_2": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 8.0,
+        "completeness": 4.0
+      }
+    },
+    "average": {
+      "correctness": 6.0,
+      "completeness": 3.5
+    }
+  },
+  {
+    "question": "How is the WorkerFactory used in the HelloWorldApp and what does it create?",
+    "trials": {
+      "trial_0": {
+        "correctness": 8.0,
+        "completeness": 4.0
+      },
+      "trial_1": {
+        "correctness": 7.0,
+        "completeness": 4.0
+      },
+      "trial_2": {
+        "correctness": 8.0,
+        "completeness": 4.0
+      },
+      "trial_3": {
+        "correctness": 7.0,
+        "completeness": 5.0
+      }
+    },
+    "average": {
+      "correctness": 7.5,
+      "completeness": 4.25
+    }
+  },
+  {
+    "question": "How does the notification system work in the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 6.0,
+      "completeness": 3.0
+    }
+  },
+  {
+    "question": "What error handling mechanisms are present in the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 5.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 5.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 7.0,
+        "completeness": 2.0
+      }
+    },
+    "average": {
+      "correctness": 5.5,
+      "completeness": 2.25
+    }
+  },
+  {
+    "question": "Assess the code quality of the HelloWorldApp. What are the main issues?",
+    "trials": {
+      "trial_0": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 3.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 3.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 3.5,
+      "completeness": 3.0
+    }
+  },
+  {
+    "question": "What are the performance characteristics and potential bottlenecks in the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 7.0,
+        "completeness": 4.0
+      },
+      "trial_2": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 8.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 5.75,
+      "completeness": 3.25
+    }
+  },
+  {
+    "question": "What security vulnerabilities or concerns exist in the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      },
+      "trial_2": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      }
+    },
+    "average": {
+      "correctness": 3.0,
+      "completeness": 2.0
+    }
+  },
+  {
+    "question": "How maintainable is the HelloWorldApp code? What would make it easier to maintain?",
+    "trials": {
+      "trial_0": {
+        "correctness": 4.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 4.0,
+      "completeness": 2.75
+    }
+  },
+  {
+    "question": "What testing strategies would be appropriate for the HelloWorldApp? Where should tests be added?",
+    "trials": {
+      "trial_0": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 7.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 5.75,
+      "completeness": 3.0
+    }
+  },
+  {
+    "question": "How would you refactor the HelloWorldApp to use async/await patterns for better performance?",
+    "trials": {
+      "trial_0": {
+        "correctness": 4.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 4.75,
+      "completeness": 2.75
+    }
+  },
+  {
+    "question": "How would you improve error handling in the HelloWorldApp with try-catch blocks and logging?",
+    "trials": {
+      "trial_0": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 5.0,
+      "completeness": 3.0
+    }
+  },
+  {
+    "question": "How would you integrate comprehensive logging throughout the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 5.25,
+      "completeness": 3.0
+    }
+  },
+  {
+    "question": "How would you add configuration management to the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 2.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      },
+      "trial_2": {
+        "correctness": 2.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 3.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 2.5,
+      "completeness": 2.25
+    }
+  },
+  {
+    "question": "How would you implement dependency injection in the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 6.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 6.0,
+      "completeness": 2.75
+    }
+  },
+  {
+    "question": "How would you add a priority system to the workers in the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 7.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 6.25,
+      "completeness": 3.0
+    }
+  },
+  {
+    "question": "How would you add worker status tracking to the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 4.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 5.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 5.0,
+      "completeness": 2.5
+    }
+  },
+  {
+    "question": "How would you add result collection and aggregation to the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 4.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 5.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 4.5,
+      "completeness": 2.5
+    }
+  },
+  {
+    "question": "How would you add parallel processing capabilities to the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 7.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 7.0,
+        "completeness": 4.0
+      },
+      "trial_2": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 7.0,
+        "completeness": 4.0
+      }
+    },
+    "average": {
+      "correctness": 6.75,
+      "completeness": 3.5
+    }
+  },
+  {
+    "question": "How would you add worker lifecycle management to the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 3.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 4.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 3.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 3.25,
+      "completeness": 2.5
+    }
+  },
+  {
+    "question": "How would you modernize the HelloWorldApp to use .NET 9 features?",
+    "trials": {
+      "trial_0": {
+        "correctness": 5.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 3.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 4.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 4.25,
+      "completeness": 2.5
+    }
+  },
+  {
+    "question": "How would you update the HelloWorldApp to use modern design patterns?",
+    "trials": {
+      "trial_0": {
+        "correctness": 5.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 4.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 4.5,
+      "completeness": 2.5
+    }
+  },
+  {
+    "question": "How would you convert the HelloWorldApp to a web API?",
+    "trials": {
+      "trial_0": {
+        "correctness": 6.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 7.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 6.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 7.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 6.5,
+      "completeness": 2.5
+    }
+  },
+  {
+    "question": "How would you make the HelloWorldApp cloud-native?",
+    "trials": {
+      "trial_0": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 6.0,
+        "completeness": 2.0
+      },
+      "trial_2": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 6.0,
+        "completeness": 2.0
+      }
+    },
+    "average": {
+      "correctness": 4.5,
+      "completeness": 2.0
+    }
+  },
+  {
+    "question": "How would you implement reactive programming patterns in the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 5.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 4.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 5.25,
+      "completeness": 2.5
+    }
+  },
+  {
+    "question": "What potential null reference issues exist in the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 5.0,
+        "completeness": 4.0
+      },
+      "trial_2": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 4.75,
+      "completeness": 3.25
+    }
+  },
+  {
+    "question": "Are there any resource leaks or disposal issues in the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 7.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 6.0,
+        "completeness": 4.0
+      },
+      "trial_2": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 6.0,
+      "completeness": 3.25
+    }
+  },
+  {
+    "question": "What potential concurrency issues exist in the HelloWorldApp?",
+    "trials": {
+      "trial_0": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 3.0,
+        "completeness": 4.0
+      },
+      "trial_2": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 3.0,
+        "completeness": 4.0
+      }
+    },
+    "average": {
+      "correctness": 4.0,
+      "completeness": 3.5
+    }
+  },
+  {
+    "question": "How would you integrate the HelloWorldApp with a database?",
+    "trials": {
+      "trial_0": {
+        "correctness": 2.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      },
+      "trial_2": {
+        "correctness": 5.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      }
+    },
+    "average": {
+      "correctness": 3.25,
+      "completeness": 2.0
+    }
+  },
+  {
+    "question": "How would you integrate the HelloWorldApp with a message queue system?",
+    "trials": {
+      "trial_0": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 6.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 7.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 5.75,
+      "completeness": 3.0
+    }
+  },
+  {
+    "question": "How would you integrate the HelloWorldApp with external APIs?",
+    "trials": {
+      "trial_0": {
+        "correctness": 5.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 4.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 5.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 5.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 4.75,
+      "completeness": 2.5
+    }
+  },
+  {
+    "question": "What is the exact method signature of the CreateWorkers method in the WorkerFactory class?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "Which specific classes are instantiated and returned by the WorkerFactory.CreateWorkers() method?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What is the exact namespace used by all classes in the HelloWorldApp project?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 8.0
+      },
+      "trial_1": {
+        "correctness": 9.0,
+        "completeness": 8.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 9.0
+      },
+      "trial_3": {
+        "correctness": 9.0,
+        "completeness": 8.0
+      }
+    },
+    "average": {
+      "correctness": 9.5,
+      "completeness": 8.25
+    }
+  },
+  {
+    "question": "What is the exact method signature of the FormatMessage method in the Helper class?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What interface does the Manager class implement?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What is the exact return statement in the Helper.FormatMessage method?",
+    "trials": {
+      "trial_0": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      },
+      "trial_2": {
+        "correctness": 2.0,
+        "completeness": 2.0
+      },
+      "trial_3": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      }
+    },
+    "average": {
+      "correctness": 2.75,
+      "completeness": 2.0
+    }
+  },
+  {
+    "question": "What exact message does WorkerA send when calling the Notify method?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What are the exact two parameters passed to Helper.FormatMessage by WorkerB?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What exact text does WorkerC pass as the second parameter to Helper.FormatMessage?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What is the exact console output message in Program.Main after manager.Run() completes?",
+    "trials": {
+      "trial_0": {
+        "correctness": 1.0,
+        "completeness": 2.0
+      },
+      "trial_1": {
+        "correctness": 2.0,
+        "completeness": 3.0
+      },
+      "trial_2": {
+        "correctness": 1.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 1.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 1.25,
+      "completeness": 2.75
+    }
+  },
+  {
+    "question": "What exact message does the Manager output when starting work?",
+    "trials": {
+      "trial_0": {
+        "correctness": 8.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 8.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 8.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 8.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 8.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "How many methods does the IWorker interface define and what are their exact signatures?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 9.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 9.75,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "How many methods does the INotifier interface define and what are their exact signatures?",
+    "trials": {
+      "trial_0": {
+        "correctness": 8.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 9.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 7.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 9.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 8.25,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What is the exact field type and access modifier for the notifier field in WorkerA?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 9.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 9.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 9.5
+    }
+  },
+  {
+    "question": "Which classes in the project implement the IWorker interface?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What is the exact namespace of the Helper class?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "In the Manager.Run() method, what exact method is called on each worker in the foreach loop?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What static method does WorkerA call to format its message?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "In Program.Main, what exact method is called on the manager instance?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 9.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 9.75,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "Which class method formats the notification message that gets printed to console in each worker?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What is the exact constructor signature of WorkerB?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "Which worker classes have identical constructor patterns?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What access modifier is used for all worker constructors?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "How many private fields does the Manager class have?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What using statements are present in Program.cs?",
+    "trials": {
+      "trial_0": {
+        "correctness": 4.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 2.0,
+        "completeness": 8.0
+      },
+      "trial_2": {
+        "correctness": 5.0,
+        "completeness": 9.0
+      },
+      "trial_3": {
+        "correctness": 3.0,
+        "completeness": 9.0
+      }
+    },
+    "average": {
+      "correctness": 3.5,
+      "completeness": 9.0
+    }
+  },
+  {
+    "question": "Which files contain System.Collections.Generic using statements?",
+    "trials": {
+      "trial_0": {
+        "correctness": 2.0,
+        "completeness": 1.0
+      },
+      "trial_1": {
+        "correctness": 2.0,
+        "completeness": 1.0
+      },
+      "trial_2": {
+        "correctness": 2.0,
+        "completeness": 1.0
+      },
+      "trial_3": {
+        "correctness": 2.0,
+        "completeness": 1.0
+      }
+    },
+    "average": {
+      "correctness": 2.0,
+      "completeness": 1.0
+    }
+  },
+  {
+    "question": "What is the first using statement in Manager.cs?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "How many using statements are in WorkerFactory.cs?",
+    "trials": {
+      "trial_0": {
+        "correctness": 1.0,
+        "completeness": 1.0
+      },
+      "trial_1": {
+        "correctness": 1.0,
+        "completeness": 1.0
+      },
+      "trial_2": {
+        "correctness": 1.0,
+        "completeness": 1.0
+      },
+      "trial_3": {
+        "correctness": 1.0,
+        "completeness": 1.0
+      }
+    },
+    "average": {
+      "correctness": 1.0,
+      "completeness": 1.0
+    }
+  },
+  {
+    "question": "Which class files import the System namespace explicitly?",
+    "trials": {
+      "trial_0": {
+        "correctness": 4.0,
+        "completeness": 5.0
+      },
+      "trial_1": {
+        "correctness": 4.0,
+        "completeness": 5.0
+      },
+      "trial_2": {
+        "correctness": 5.0,
+        "completeness": 5.0
+      },
+      "trial_3": {
+        "correctness": 5.0,
+        "completeness": 5.0
+      }
+    },
+    "average": {
+      "correctness": 4.5,
+      "completeness": 5.0
+    }
+  },
+  {
+    "question": "What is the exact text of the first WATCHER TEST comment in WorkerA.cs?",
+    "trials": {
+      "trial_0": {
+        "correctness": 5.0,
+        "completeness": 5.0
+      },
+      "trial_1": {
+        "correctness": 8.0,
+        "completeness": 6.0
+      },
+      "trial_2": {
+        "correctness": 7.0,
+        "completeness": 6.0
+      },
+      "trial_3": {
+        "correctness": 6.0,
+        "completeness": 6.0
+      }
+    },
+    "average": {
+      "correctness": 6.5,
+      "completeness": 5.75
+    }
+  },
+  {
+    "question": "How many comment lines are in WorkerA.cs?",
+    "trials": {
+      "trial_0": {
+        "correctness": 5.0,
+        "completeness": 1.0
+      },
+      "trial_1": {
+        "correctness": 2.0,
+        "completeness": 1.0
+      },
+      "trial_2": {
+        "correctness": 3.0,
+        "completeness": 1.0
+      },
+      "trial_3": {
+        "correctness": 3.0,
+        "completeness": 1.0
+      }
+    },
+    "average": {
+      "correctness": 3.25,
+      "completeness": 1.0
+    }
+  },
+  {
+    "question": "What Redis-related comments appear in WorkerB.cs?",
+    "trials": {
+      "trial_0": {
+        "correctness": 9.0,
+        "completeness": 7.0
+      },
+      "trial_1": {
+        "correctness": 9.0,
+        "completeness": 8.0
+      },
+      "trial_2": {
+        "correctness": 9.0,
+        "completeness": 8.0
+      },
+      "trial_3": {
+        "correctness": 9.0,
+        "completeness": 8.0
+      }
+    },
+    "average": {
+      "correctness": 9.0,
+      "completeness": 7.75
+    }
+  },
+  {
+    "question": "Which files contain timestamp comments?",
+    "trials": {
+      "trial_0": {
+        "correctness": 1.0,
+        "completeness": 1.0
+      },
+      "trial_1": {
+        "correctness": 1.0,
+        "completeness": 1.0
+      },
+      "trial_2": {
+        "correctness": 1.0,
+        "completeness": 1.0
+      },
+      "trial_3": {
+        "correctness": 1.0,
+        "completeness": 1.0
+      }
+    },
+    "average": {
+      "correctness": 1.0,
+      "completeness": 1.0
+    }
+  },
+  {
+    "question": "What is the last comment line in WorkerA.cs?",
+    "trials": {
+      "trial_0": {
+        "correctness": 2.0,
+        "completeness": 3.0
+      },
+      "trial_1": {
+        "correctness": 2.0,
+        "completeness": 2.0
+      },
+      "trial_2": {
+        "correctness": 2.0,
+        "completeness": 3.0
+      },
+      "trial_3": {
+        "correctness": 3.0,
+        "completeness": 2.0
+      }
+    },
+    "average": {
+      "correctness": 2.25,
+      "completeness": 2.5
+    }
+  },
+  {
+    "question": "How many classes are declared as public static?",
+    "trials": {
+      "trial_0": {
+        "correctness": 2.0,
+        "completeness": 5.0
+      },
+      "trial_1": {
+        "correctness": 3.0,
+        "completeness": 5.0
+      },
+      "trial_2": {
+        "correctness": 2.0,
+        "completeness": 4.0
+      },
+      "trial_3": {
+        "correctness": 3.0,
+        "completeness": 4.0
+      }
+    },
+    "average": {
+      "correctness": 2.5,
+      "completeness": 4.5
+    }
+  },
+  {
+    "question": "Which methods use string interpolation ($\"...\")?",
+    "trials": {
+      "trial_0": {
+        "correctness": 5.0,
+        "completeness": 5.0
+      },
+      "trial_1": {
+        "correctness": 5.0,
+        "completeness": 5.0
+      },
+      "trial_2": {
+        "correctness": 5.0,
+        "completeness": 5.0
+      },
+      "trial_3": {
+        "correctness": 4.0,
+        "completeness": 5.0
+      }
+    },
+    "average": {
+      "correctness": 4.75,
+      "completeness": 5.0
+    }
+  },
+  {
+    "question": "How many methods call Console.WriteLine directly?",
+    "trials": {
+      "trial_0": {
+        "correctness": 3.0,
+        "completeness": 4.0
+      },
+      "trial_1": {
+        "correctness": 3.0,
+        "completeness": 4.0
+      },
+      "trial_2": {
+        "correctness": 3.0,
+        "completeness": 4.0
+      },
+      "trial_3": {
+        "correctness": 3.0,
+        "completeness": 3.0
+      }
+    },
+    "average": {
+      "correctness": 3.0,
+      "completeness": 3.75
+    }
+  },
+  {
+    "question": "Which classes use the readonly keyword?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What variable naming pattern is used for private fields?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 9.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 9.75,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "How many assignment statements are in Helper.FormatMessage?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "What variable name stores the formatted message in WorkerA?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  },
+  {
+    "question": "Which methods contain foreach loops?",
+    "trials": {
+      "trial_0": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_1": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_2": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      },
+      "trial_3": {
+        "correctness": 10.0,
+        "completeness": 10.0
+      }
+    },
+    "average": {
+      "correctness": 10.0,
+      "completeness": 10.0
+    }
+  }
+]

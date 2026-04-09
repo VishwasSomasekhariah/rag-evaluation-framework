@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "timestamp": "2025-09-18T15:29:39.294369",
+    "evaluation_type": "reference_based",
+    "framework": "benchmark_qed",
+    "tool_version": "CLI",
+    "total_scenarios": 79
+  },
+  "approach_results": {
+    "vector": {
+      "status": "error",
+      "error": "Evaluation failed: [Errno 21] Is a directory: '/tmp/tmpf1qlpur_/vector/results.json'"
+    }
+  },
+  "timing_info": {
+    "vector": 14.385219943523406
+  },
+  "summary": {
+    "approaches_evaluated": 0,
+    "approaches_failed": 1,
+    "tool_used": "benchmark-qed CLI",
+    "evaluation_method": "reference_based"
+  },
+  "timing_summary": {
+    "total_evaluation_time_minutes": 14.385219943523406,
+    "current_session_time_minutes": 14.385439014434814,
+    "approach_breakdown_minutes": {
+      "vector": 14.385219943523406
+    },
+    "resumed_from_previous_sessions": false
+  }
+}

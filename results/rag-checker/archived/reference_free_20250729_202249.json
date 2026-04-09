@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "timestamp": "2025-07-29T20:23:01.330890",
+    "evaluation_type": "reference_free",
+    "framework": "rag_checker",
+    "tool_version": "Python API",
+    "metrics_evaluated": [
+      "faithfulness",
+      "hallucination",
+      "self_knowledge"
+    ],
+    "total_scenarios": 37
+  },
+  "approach_results": {
+    "vector": {
+      "status": "error",
+      "error": "'gt_answer'"
+    },
+    "cpg": {
+      "status": "error",
+      "error": "'gt_answer'"
+    },
+    "comprehensive": {
+      "status": "error",
+      "error": "'gt_answer'"
+    }
+  },
+  "summary": {
+    "approaches_evaluated": 0,
+    "approaches_failed": 3,
+    "tool_used": "ragchecker-python-api",
+    "evaluation_method": "reference_free_faithfulness_analysis"
+  }
+}

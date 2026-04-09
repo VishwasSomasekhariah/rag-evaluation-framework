@@ -1,0 +1,977 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-25T15:46:57.471061",
+    "evaluation_type": "reference_based",
+    "framework": "trulens",
+    "tool_version": "TruLens Python API",
+    "metrics_evaluated": [
+      "agreement_measure",
+      "bert_score",
+      "bleu",
+      "rouge"
+    ],
+    "total_scenarios": 61
+  },
+  "approach_results": {
+    "vector": {
+      "status": "error",
+      "dataset_size": 61,
+      "successful_evaluations": 0,
+      "metrics": {},
+      "raw_evaluation": [
+        {
+          "query_id": "T002",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T003",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T001",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T005",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F001",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T004",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F002",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F003",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F004",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F005",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T038",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T039",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T040",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T041",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T042",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T043",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T044",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T045",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T046",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T047",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T048",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T049",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T050",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T051",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T052",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T053",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T054",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T055",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T056",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T057",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T058",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T059",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T060",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T061",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T062",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T063",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T064",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T065",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T066",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T067",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T068",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T069",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T070",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T072",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T071",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T073",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T074",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T075",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T076",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T077",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T078",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T079",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T080",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T081",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T082",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T083",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T084",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T086",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T087",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T088",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T089",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        }
+      ]
+    },
+    "cpg": {
+      "status": "error",
+      "dataset_size": 61,
+      "successful_evaluations": 0,
+      "metrics": {},
+      "raw_evaluation": [
+        {
+          "query_id": "T003",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T001",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T002",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F001",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T005",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T004",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F002",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F003",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F004",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F005",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T038",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T039",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T040",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T041",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T042",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T043",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T044",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T045",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T047",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T046",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T048",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T049",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T050",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T051",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T053",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T054",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T052",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T055",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T056",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T057",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T058",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T060",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T059",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T061",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T062",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T063",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T064",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T065",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T066",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T068",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T069",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T067",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T070",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T071",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T072",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T073",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T074",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T075",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T077",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T076",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T078",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T079",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T081",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T080",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T083",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T082",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T084",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T087",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T086",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T088",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T089",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        }
+      ]
+    },
+    "hybrid": {
+      "status": "error",
+      "dataset_size": 61,
+      "successful_evaluations": 0,
+      "metrics": {},
+      "raw_evaluation": [
+        {
+          "query_id": "T001",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T003",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T002",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T004",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T005",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F001",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F002",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F004",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F003",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "F005",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T038",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T039",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T040",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T041",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T042",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T043",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T044",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T045",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T046",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T047",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T048",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T049",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T050",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T051",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T052",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T053",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T054",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T055",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T056",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T057",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T058",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T059",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T060",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T062",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T061",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T063",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T065",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T064",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T066",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T067",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T068",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T069",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T070",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T071",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T072",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T073",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T074",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T075",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T076",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T077",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T078",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T079",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T080",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T081",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T082",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T083",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T084",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T086",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T087",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T088",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        },
+        {
+          "query_id": "T089",
+          "error": "Endpoint OpenAIEndpoint request failed 1 time(s): \n\tError code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",
+          "status": "error"
+        }
+      ]
+    }
+  },
+  "timing_info": {
+    "vector": 1.0354846000671387,
+    "cpg": 1.0244848171869914,
+    "hybrid": 1.024147888024648
+  },
+  "summary": {
+    "approaches_evaluated": 0,
+    "approaches_failed": 3,
+    "tool_used": "trulens-eval",
+    "evaluation_method": "reference_based_ground_truth_comparison"
+  },
+  "timing_summary": {
+    "total_evaluation_time_minutes": 3.0841173052787783,
+    "current_session_time_minutes": 3.0841894865036013,
+    "approach_breakdown_minutes": {
+      "vector": 1.0354846000671387,
+      "cpg": 1.0244848171869914,
+      "hybrid": 1.024147888024648
+    },
+    "resumed_from_previous_sessions": false
+  }
+}

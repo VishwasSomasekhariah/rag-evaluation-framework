@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "timestamp": "2025-07-29T15:09:03.495646",
+    "evaluation_type": "reference_free",
+    "framework": "rag_checker",
+    "metrics_evaluated": [
+      "self_consistency",
+      "logical_coherence",
+      "internal_contradiction",
+      "response_plausibility",
+      "confidence_estimation"
+    ],
+    "total_scenarios": 37
+  },
+  "approach_results": {
+    "vector": {
+      "status": "error",
+      "dataset_size": 37,
+      "metrics": {}
+    },
+    "cpg": {
+      "status": "error",
+      "dataset_size": 37,
+      "metrics": {}
+    },
+    "comprehensive": {
+      "status": "error",
+      "dataset_size": 37,
+      "metrics": {}
+    }
+  },
+  "summary": {
+    "approaches_evaluated": 0,
+    "approaches_failed": 3,
+    "metric_comparison": {},
+    "best_performing_approach": {}
+  }
+}

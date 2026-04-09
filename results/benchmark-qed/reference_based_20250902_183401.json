@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "timestamp": "2025-09-02T18:34:03.954017",
+    "evaluation_type": "reference_based",
+    "framework": "benchmark_qed",
+    "tool_version": "CLI",
+    "total_scenarios": 90
+  },
+  "approach_results": {
+    "vector": {
+      "status": "error",
+      "error": "Evaluation failed: [Errno 21] Is a directory: '/tmp/tmpa310u68d/vector/output/evaluation_results.json'"
+    },
+    "cpg": {
+      "status": "error",
+      "error": "Evaluation failed: [Errno 21] Is a directory: '/tmp/tmpa310u68d/cpg/output/evaluation_results.json'"
+    },
+    "hybrid": {
+      "status": "error",
+      "error": "Evaluation failed: [Errno 21] Is a directory: '/tmp/tmpa310u68d/hybrid/output/evaluation_results.json'"
+    }
+  },
+  "summary": {
+    "approaches_evaluated": 0,
+    "approaches_failed": 3,
+    "tool_used": "benchmark-qed CLI",
+    "evaluation_method": "reference_based"
+  }
+}

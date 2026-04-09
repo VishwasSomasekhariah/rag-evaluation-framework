@@ -1,0 +1,146 @@
+{
+  "metadata": {
+    "timestamp": "2025-10-08T14:36:57.394966",
+    "evaluation_type": "reference_based",
+    "framework": "benchmark_qed",
+    "tool_version": "CLI",
+    "total_scenarios": 42
+  },
+  "approach_results": {
+    "vector": {
+      "status": "success",
+      "dataset_size": 42,
+      "metrics": {
+        "completeness": {
+          "mean": 7.904761904761905,
+          "std": 3.3134611727483176,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 168
+        },
+        "factual_correctness": {
+          "mean": 7.107142857142857,
+          "std": 4.203223981271363,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 168
+        },
+        "precision": {
+          "mean": 5.017857142857143,
+          "std": 4.47409636298841,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 168
+        },
+        "overall": {
+          "mean": 6.676587301587301,
+          "std": 4.207486649895054,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 504
+        }
+      },
+      "raw_benchmark_qed_output": {
+        "csv_file": "results/benchmark-qed/workspace/vector/results/reference_scores-generated_vector.csv",
+        "results_dir": "results/benchmark-qed/workspace/vector/results"
+      }
+    },
+    "cpg": {
+      "status": "success",
+      "dataset_size": 42,
+      "metrics": {
+        "completeness": {
+          "mean": 6.446428571428571,
+          "std": 3.983237090745219,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 168
+        },
+        "factual_correctness": {
+          "mean": 5.767857142857143,
+          "std": 4.492020987375327,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 168
+        },
+        "precision": {
+          "mean": 5.684523809523809,
+          "std": 4.48295698670768,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 168
+        },
+        "overall": {
+          "mean": 5.966269841269841,
+          "std": 4.339379158674803,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 504
+        }
+      },
+      "raw_benchmark_qed_output": {
+        "csv_file": "results/benchmark-qed/workspace/cpg/results/reference_scores-generated_cpg.csv",
+        "results_dir": "results/benchmark-qed/workspace/cpg/results"
+      }
+    },
+    "hybrid": {
+      "status": "success",
+      "dataset_size": 42,
+      "metrics": {
+        "completeness": {
+          "mean": 8.476190476190476,
+          "std": 3.147093104968118,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 168
+        },
+        "factual_correctness": {
+          "mean": 8.553571428571429,
+          "std": 3.3054048966219325,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 168
+        },
+        "precision": {
+          "mean": 7.642857142857143,
+          "std": 3.957039709847012,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 168
+        },
+        "overall": {
+          "mean": 8.22420634920635,
+          "std": 3.5117898600161244,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 504
+        }
+      },
+      "raw_benchmark_qed_output": {
+        "csv_file": "results/benchmark-qed/workspace/hybrid/results/reference_scores-generated_hybrid.csv",
+        "results_dir": "results/benchmark-qed/workspace/hybrid/results"
+      }
+    }
+  },
+  "timing_info": {
+    "vector": 5.213821029663086,
+    "cpg": 7.055266948541005,
+    "hybrid": 6.2966324607531226
+  },
+  "summary": {
+    "approaches_evaluated": 3,
+    "approaches_failed": 0,
+    "tool_used": "benchmark-qed CLI",
+    "evaluation_method": "reference_based"
+  },
+  "timing_summary": {
+    "total_evaluation_time_minutes": 18.565720438957214,
+    "current_session_time_minutes": 18.568492305278777,
+    "approach_breakdown_minutes": {
+      "vector": 5.213821029663086,
+      "cpg": 7.055266948541005,
+      "hybrid": 6.2966324607531226
+    },
+    "resumed_from_previous_sessions": false
+  }
+}

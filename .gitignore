@@ -23,6 +23,9 @@ env/
 .env.*
 *.env
 
+# benchmark-qed workspace (contains .env files with secrets)
+results/benchmark-qed/workspace/
+
 # Secrets / credentials
 *.key
 *.pem

@@ -1,0 +1,125 @@
+{
+  "metadata": {
+    "timestamp": "2025-10-07T20:56:23.031478",
+    "evaluation_type": "reference_based",
+    "framework": "benchmark_qed",
+    "tool_version": "CLI",
+    "total_scenarios": 79
+  },
+  "approach_results": {
+    "vector": {
+      "status": "success",
+      "dataset_size": 79,
+      "metrics": {
+        "completeness": {
+          "mean": 5.5854430379746836,
+          "std": 3.421216860083171,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 316
+        },
+        "correctness": {
+          "mean": 6.5854430379746836,
+          "std": 2.937477733809866,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 316
+        },
+        "overall": {
+          "mean": 6.0854430379746836,
+          "std": 3.227499050375236,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 632
+        }
+      },
+      "raw_benchmark_qed_output": {
+        "csv_file": "results/benchmark-qed/workspace/vector/results/reference_scores-generated_vector.csv",
+        "results_dir": "results/benchmark-qed/workspace/vector/results"
+      }
+    },
+    "cpg": {
+      "status": "success",
+      "dataset_size": 79,
+      "metrics": {
+        "completeness": {
+          "mean": 4.120253164556962,
+          "std": 3.7549251959322634,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 316
+        },
+        "correctness": {
+          "mean": 5.006329113924051,
+          "std": 3.4886739627351684,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 316
+        },
+        "overall": {
+          "mean": 4.563291139240507,
+          "std": 3.651224078260374,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 632
+        }
+      },
+      "raw_benchmark_qed_output": {
+        "csv_file": "results/benchmark-qed/workspace/cpg/results/reference_scores-generated_cpg.csv",
+        "results_dir": "results/benchmark-qed/workspace/cpg/results"
+      }
+    },
+    "hybrid": {
+      "status": "success",
+      "dataset_size": 79,
+      "metrics": {
+        "completeness": {
+          "mean": 5.9525316455696204,
+          "std": 3.524905948419204,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 316
+        },
+        "correctness": {
+          "mean": 7.212025316455696,
+          "std": 2.780352805109104,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 316
+        },
+        "overall": {
+          "mean": 6.582278481012659,
+          "std": 3.2363935035452807,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 632
+        }
+      },
+      "raw_benchmark_qed_output": {
+        "csv_file": "results/benchmark-qed/workspace/hybrid/results/reference_scores-generated_hybrid.csv",
+        "results_dir": "results/benchmark-qed/workspace/hybrid/results"
+      }
+    }
+  },
+  "timing_info": {
+    "vector": 8.421266905466716,
+    "cpg": 7.596985161304474,
+    "hybrid": 7.821844474474589
+  },
+  "summary": {
+    "approaches_evaluated": 3,
+    "approaches_failed": 0,
+    "tool_used": "benchmark-qed CLI",
+    "evaluation_method": "reference_based"
+  },
+  "timing_summary": {
+    "total_evaluation_time_minutes": 23.840096541245778,
+    "current_session_time_minutes": 23.842374821503956,
+    "approach_breakdown_minutes": {
+      "vector": 8.421266905466716,
+      "cpg": 7.596985161304474,
+      "hybrid": 7.821844474474589
+    },
+    "resumed_from_previous_sessions": false
+  }
+}

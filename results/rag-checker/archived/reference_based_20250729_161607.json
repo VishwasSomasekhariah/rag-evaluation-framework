@@ -1,0 +1,1598 @@
+{
+  "metadata": {
+    "timestamp": "2025-07-29T16:16:08.384616",
+    "evaluation_type": "reference_based",
+    "framework": "rag_checker",
+    "tool_version": "CLI",
+    "total_scenarios": 37
+  },
+  "approach_results": {
+    "vector": {
+      "status": "success",
+      "dataset_size": 37,
+      "metrics": {},
+      "raw_ragchecker_output": {
+        "scenarios": [
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 0,
+            "query": "Analyze the overall architecture of the HelloWorldApp. What are the main components and how do they interact?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 1,
+            "query": "Find all classes in the HelloWorldApp that implement specific design patterns like Factory, Observer, or Strategy patterns."
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 2,
+            "query": "What are the dependencies and relationships between different classes in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 3,
+            "query": "Analyze the class hierarchy and inheritance structure in the HelloWorldApp."
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 4,
+            "query": "What are the key methods in the HelloWorldApp and their cyclomatic complexity?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 5,
+            "query": "What is the core business logic of the HelloWorldApp? How do the workers coordinate?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 6,
+            "query": "Trace the data flow through the HelloWorldApp from Manager to Workers."
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 7,
+            "query": "How do the workers communicate with the Manager in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 8,
+            "query": "How is the WorkerFactory used in the HelloWorldApp and what does it create?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 9,
+            "query": "How does the notification system work in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 10,
+            "query": "What error handling mechanisms are present in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 11,
+            "query": "Assess the code quality of the HelloWorldApp. What are the main issues?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 12,
+            "query": "What are the performance characteristics and potential bottlenecks in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 13,
+            "query": "What security vulnerabilities or concerns exist in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 14,
+            "query": "How maintainable is the HelloWorldApp code? What would make it easier to maintain?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 15,
+            "query": "What testing strategies would be appropriate for the HelloWorldApp? Where should tests be added?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 16,
+            "query": "How would you refactor the HelloWorldApp to use async/await patterns for better performance?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 17,
+            "query": "How would you improve error handling in the HelloWorldApp with try-catch blocks and logging?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 18,
+            "query": "How would you integrate comprehensive logging throughout the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 19,
+            "query": "How would you add configuration management to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 20,
+            "query": "How would you implement dependency injection in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 21,
+            "query": "How would you add a priority system to the workers in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 22,
+            "query": "How would you add worker status tracking to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 23,
+            "query": "How would you add result collection and aggregation to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 24,
+            "query": "How would you add parallel processing capabilities to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 25,
+            "query": "How would you add worker lifecycle management to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 26,
+            "query": "How would you modernize the HelloWorldApp to use .NET 9 features?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 27,
+            "query": "How would you update the HelloWorldApp to use modern design patterns?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 28,
+            "query": "How would you convert the HelloWorldApp to a web API?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 29,
+            "query": "How would you make the HelloWorldApp cloud-native?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 30,
+            "query": "How would you implement reactive programming patterns in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 31,
+            "query": "What potential null reference issues exist in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 32,
+            "query": "Are there any resource leaks or disposal issues in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 33,
+            "query": "What potential concurrency issues exist in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 34,
+            "query": "How would you integrate the HelloWorldApp with a database?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 35,
+            "query": "How would you integrate the HelloWorldApp with a message queue system?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 36,
+            "query": "How would you integrate the HelloWorldApp with external APIs?"
+          }
+        ]
+      }
+    },
+    "cpg": {
+      "status": "success",
+      "dataset_size": 37,
+      "metrics": {},
+      "raw_ragchecker_output": {
+        "scenarios": [
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 0,
+            "query": "Analyze the overall architecture of the HelloWorldApp. What are the main components and how do they interact?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 1,
+            "query": "Find all classes in the HelloWorldApp that implement specific design patterns like Factory, Observer, or Strategy patterns."
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 2,
+            "query": "What are the dependencies and relationships between different classes in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 3,
+            "query": "Analyze the class hierarchy and inheritance structure in the HelloWorldApp."
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 4,
+            "query": "What are the key methods in the HelloWorldApp and their cyclomatic complexity?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 5,
+            "query": "What is the core business logic of the HelloWorldApp? How do the workers coordinate?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 6,
+            "query": "Trace the data flow through the HelloWorldApp from Manager to Workers."
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 7,
+            "query": "How do the workers communicate with the Manager in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 8,
+            "query": "How is the WorkerFactory used in the HelloWorldApp and what does it create?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 9,
+            "query": "How does the notification system work in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 10,
+            "query": "What error handling mechanisms are present in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 11,
+            "query": "Assess the code quality of the HelloWorldApp. What are the main issues?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 12,
+            "query": "What are the performance characteristics and potential bottlenecks in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 13,
+            "query": "What security vulnerabilities or concerns exist in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 14,
+            "query": "How maintainable is the HelloWorldApp code? What would make it easier to maintain?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 15,
+            "query": "What testing strategies would be appropriate for the HelloWorldApp? Where should tests be added?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 16,
+            "query": "How would you refactor the HelloWorldApp to use async/await patterns for better performance?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 17,
+            "query": "How would you improve error handling in the HelloWorldApp with try-catch blocks and logging?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 18,
+            "query": "How would you integrate comprehensive logging throughout the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 19,
+            "query": "How would you add configuration management to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 20,
+            "query": "How would you implement dependency injection in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 21,
+            "query": "How would you add a priority system to the workers in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 22,
+            "query": "How would you add worker status tracking to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 23,
+            "query": "How would you add result collection and aggregation to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 24,
+            "query": "How would you add parallel processing capabilities to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 25,
+            "query": "How would you add worker lifecycle management to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 26,
+            "query": "How would you modernize the HelloWorldApp to use .NET 9 features?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 27,
+            "query": "How would you update the HelloWorldApp to use modern design patterns?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 28,
+            "query": "How would you convert the HelloWorldApp to a web API?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 29,
+            "query": "How would you make the HelloWorldApp cloud-native?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 30,
+            "query": "How would you implement reactive programming patterns in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 31,
+            "query": "What potential null reference issues exist in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 32,
+            "query": "Are there any resource leaks or disposal issues in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 33,
+            "query": "What potential concurrency issues exist in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 34,
+            "query": "How would you integrate the HelloWorldApp with a database?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 35,
+            "query": "How would you integrate the HelloWorldApp with a message queue system?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 36,
+            "query": "How would you integrate the HelloWorldApp with external APIs?"
+          }
+        ]
+      }
+    },
+    "comprehensive": {
+      "status": "success",
+      "dataset_size": 37,
+      "metrics": {},
+      "raw_ragchecker_output": {
+        "scenarios": [
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 0,
+            "query": "Analyze the overall architecture of the HelloWorldApp. What are the main components and how do they interact?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 1,
+            "query": "Find all classes in the HelloWorldApp that implement specific design patterns like Factory, Observer, or Strategy patterns."
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 2,
+            "query": "What are the dependencies and relationships between different classes in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 3,
+            "query": "Analyze the class hierarchy and inheritance structure in the HelloWorldApp."
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 4,
+            "query": "What are the key methods in the HelloWorldApp and their cyclomatic complexity?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 5,
+            "query": "What is the core business logic of the HelloWorldApp? How do the workers coordinate?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 6,
+            "query": "Trace the data flow through the HelloWorldApp from Manager to Workers."
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 7,
+            "query": "How do the workers communicate with the Manager in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 8,
+            "query": "How is the WorkerFactory used in the HelloWorldApp and what does it create?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 9,
+            "query": "How does the notification system work in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 10,
+            "query": "What error handling mechanisms are present in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 11,
+            "query": "Assess the code quality of the HelloWorldApp. What are the main issues?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 12,
+            "query": "What are the performance characteristics and potential bottlenecks in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 13,
+            "query": "What security vulnerabilities or concerns exist in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 14,
+            "query": "How maintainable is the HelloWorldApp code? What would make it easier to maintain?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 15,
+            "query": "What testing strategies would be appropriate for the HelloWorldApp? Where should tests be added?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 16,
+            "query": "How would you refactor the HelloWorldApp to use async/await patterns for better performance?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 17,
+            "query": "How would you improve error handling in the HelloWorldApp with try-catch blocks and logging?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 18,
+            "query": "How would you integrate comprehensive logging throughout the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 19,
+            "query": "How would you add configuration management to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 20,
+            "query": "How would you implement dependency injection in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 21,
+            "query": "How would you add a priority system to the workers in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 22,
+            "query": "How would you add worker status tracking to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 23,
+            "query": "How would you add result collection and aggregation to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 24,
+            "query": "How would you add parallel processing capabilities to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 25,
+            "query": "How would you add worker lifecycle management to the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 26,
+            "query": "How would you modernize the HelloWorldApp to use .NET 9 features?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 27,
+            "query": "How would you update the HelloWorldApp to use modern design patterns?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 28,
+            "query": "How would you convert the HelloWorldApp to a web API?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 29,
+            "query": "How would you make the HelloWorldApp cloud-native?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 30,
+            "query": "How would you implement reactive programming patterns in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 31,
+            "query": "What potential null reference issues exist in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 32,
+            "query": "Are there any resource leaks or disposal issues in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 33,
+            "query": "What potential concurrency issues exist in the HelloWorldApp?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 34,
+            "query": "How would you integrate the HelloWorldApp with a database?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 35,
+            "query": "How would you integrate the HelloWorldApp with a message queue system?"
+          },
+          {
+            "results": [],
+            "metrics": {
+              "overall_metrics": {
+                "precision": NaN,
+                "recall": NaN,
+                "f1": NaN
+              },
+              "retriever_metrics": {},
+              "generator_metrics": {}
+            },
+            "scenario_index": 36,
+            "query": "How would you integrate the HelloWorldApp with external APIs?"
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "approaches_evaluated": 3,
+    "approaches_failed": 0,
+    "tool_used": "ragchecker-cli",
+    "evaluation_method": "reference_based_factual_verification"
+  }
+}

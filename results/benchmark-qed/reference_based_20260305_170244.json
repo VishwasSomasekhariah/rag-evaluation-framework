@@ -1,0 +1,110 @@
+{
+  "metadata": {
+    "timestamp": "2026-03-05T17:02:47.173212",
+    "evaluation_type": "reference_based",
+    "framework": "benchmark_qed",
+    "tool_version": "CLI",
+    "total_scenarios": 61
+  },
+  "approach_results": {
+    "vector": {
+      "status": "success",
+      "dataset_size": 61,
+      "metrics": {
+        "factual_correctness": {
+          "success_rate": 86.88524590163934,
+          "queries_passed": 53,
+          "queries_total": 61,
+          "description": "86.9% of queries passed (score=10)"
+        },
+        "completeness": {
+          "mean": 7.833333333333333,
+          "std": 2.4889555676730426,
+          "min": 1.0,
+          "max": 10.0,
+          "queries_total": 61,
+          "description": "Average score: 7.83/10"
+        },
+        "precision": {
+          "success_rate": 83.60655737704919,
+          "queries_passed": 51,
+          "queries_total": 61,
+          "description": "83.6% of queries passed (score=10)"
+        },
+        "overall": {
+          "mean": 8.046448087431694,
+          "std": 2.7951674318830255,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 1098
+        }
+      },
+      "raw_benchmark_qed_output": {
+        "csv_file": "results/benchmark-qed/workspace/vector/results/reference_scores-generated_vector.csv",
+        "results_dir": "results/benchmark-qed/workspace/vector/results"
+      }
+    },
+    "cpg": {
+      "status": "error",
+      "error": "CLI failed: \u256d\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 Traceback (most recent call last) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n\u2502 /root/.local/share/uv/tools/benchmark-qed/lib/python3.12/site-packages/benchmark_qed/autoe/cli.py:203 in reference_scores                                                                                                                                                          \u2502\n\u2502                                                                                                                                                                                                                                                                                    \u2502\n\u2502   200 \u2502   llm_client = ModelFactory.create_chat_model(config.llm_config)                                                                                                                                                                                                           \u2502\n\u2502   201 \u2502                                                                                                                                                                                                                                                                            \u2502\n\u2502   202 \u2502   for generated in config.generated:                                                                                                                                                                                                                                       \u2502\n\u2502 \u2771 203 \u2502   \u2502   result = get_reference_scores(                                                                                                                                                                                                                                       \u2502\n\u2502   204 \u2502   \u2502   \u2502   llm_client=llm_client,                                                                                                                                                                                                                                           \u2502\n\u2502   205 \u2502   \u2502   \u2502   llm_config=config.llm_config,                                                                                                                                                                                                                                    \u2502\n\u2502   206 \u2502   \u2502   \u2502   generated_answers=pd.read_json(                                                                                                                                                                                                                                  \u2502\n\u2502                                                                                                                                                                                                                                                                                    \u2502\n\u2502 /root/.local/share/uv/tools/benchmark-qed/lib/python3.12/site-packages/benchmark_qed/autoe/reference_scores.py:110 in get_reference_scores                                                                                                                                         \u2502\n\u2502                                                                                                                                                                                                                                                                                    \u2502\n\u2502   107 \u2502   \u2502   ]                                                                                                                                                                                                                                                                    \u2502\n\u2502   108 \u2502   \u2502                                                                                                                                                                                                                                                                        \u2502\n\u2502   109 \u2502   \u2502   loop = asyncio.get_event_loop()                                                                                                                                                                                                                                      \u2502\n\u2502 \u2771 110 \u2502   \u2502   results = loop.run_until_complete(asyncio.gather(*tasks))                                                                                                                                                                                                            \u2502\n\u2502   111 \u2502   \u2502                                                                                                                                                                                                                                                                        \u2502\n\u2502   112 \u2502   \u2502   return pd.DataFrame(results)                                                                                                                                                                                                                                         \u2502\n\u2502   113                                                                                                                                                                                                                                                                              \u2502\n\u2502                                                                                                                                                                                                                                                                                    \u2502\n\u2502 /usr/local/lib/python3.12/asyncio/base_events.py:686 in run_until_complete                                                                                                                                                                                                         \u2502\n\u2502                                                                                                                                                                                                                                                                                    \u2502\n\u2502    683 \u2502   \u2502   if not future.done():                                                                                                                                                                                                                                               \u2502\n\u2502    684 \u2502   \u2502   \u2502   raise RuntimeError('Event loop stopped before Future completed.')                                                                                                                                                                                               \u2502\n\u2502    685 \u2502   \u2502                                                                                                                                                                                                                                                                       \u2502\n\u2502 \u2771  686 \u2502   \u2502   return future.result()                                                                                                                                                                                                                                              \u2502\n\u2502    687 \u2502                                                                                                                                                                                                                                                                           \u2502\n\u2502    688 \u2502   def stop(self):                                                                                                                                                                                                                                                         \u2502\n\u2502    689 \u2502   \u2502   \"\"\"Stop running the event loop.                                                                                                                                                                                                                                     \u2502\n\u2502                                                                                                                                                                                                                                                                                    \u2502\n\u2502 /root/.local/share/uv/tools/benchmark-qed/lib/python3.12/site-packages/benchmark_qed/autoe/reference_scores.py:170 in get_reference_score                                                                                                                                          \u2502\n\u2502                                                                                                                                                                                                                                                                                    \u2502\n\u2502   167 \u2502   \u2502   score_min=score_min,                                                                                                                                                                                                                                                 \u2502\n\u2502   168 \u2502   \u2502   score_max=score_max,                                                                                                                                                                                                                                                 \u2502\n\u2502   169 \u2502   ).strip()                                                                                                                                                                                                                                                                \u2502\n\u2502 \u2771 170 \u2502   assessment_response = await chat_typed_response(                                                                                                                                                                                                                         \u2502\n\u2502   171 \u2502   \u2502   llm,                                                                                                                                                                                                                                                                 \u2502\n\u2502   172 \u2502   \u2502   messages=[                                                                                                                                                                                                                                                           \u2502\n\u2502   173 \u2502   \u2502   \u2502   {                                                                                                                                                                                                                                                                \u2502\n\u2502                                                                                                                                                                                                                                                                                    \u2502\n\u2502 /root/.local/share/uv/tools/benchmark-qed/lib/python3.12/site-packages/benchmark_qed/llm/utils.py:35 in chat_typed_response                                                                                                                                                        \u2502\n\u2502                                                                                                                                                                                                                                                                                    \u2502\n\u2502   32 \u2502   \u2502   \u2502   )                                                                                                                                                                                                                                                                 \u2502\n\u2502   33 \u2502   \u2502   \u2502   json_response = repair_json(str(response.output.content))                                                                                                                                                                                                         \u2502\n\u2502   34 \u2502   \u2502   \u2502   parsed_response = json.loads(json_response)                                                                                                                                                                                                                       \u2502\n\u2502 \u2771 35 \u2502   \u2502   \u2502   return data_model(**parsed_response)                                                                                                                                                                                                                              \u2502\n\u2502   36 \u2502   \u2502   except json.JSONDecodeError as e:                                                                                                                                                                                                                                     \u2502\n\u2502   37 \u2502   \u2502   \u2502   msg = f\"JSON decoding error: {e}, retrying...\"                                                                                                                                                                                                                    \u2502\n\u2502   38 \u2502   \u2502   \u2502   logger.warning(msg)                                                                                                                                                                                                                                               \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\nTypeError: benchmark_qed.autoe.data_model.reference.ReferenceLLMResponse() argument after ** must be a mapping, not list\n"
+    },
+    "hybrid": {
+      "status": "success",
+      "dataset_size": 61,
+      "metrics": {
+        "factual_correctness": {
+          "success_rate": 93.44262295081968,
+          "queries_passed": 57,
+          "queries_total": 61,
+          "description": "93.4% of queries passed (score=10)"
+        },
+        "completeness": {
+          "mean": 8.997267759562842,
+          "std": 1.6890550389675967,
+          "min": 3.5,
+          "max": 10.0,
+          "queries_total": 61,
+          "description": "Average score: 9.00/10"
+        },
+        "precision": {
+          "success_rate": 93.44262295081968,
+          "queries_passed": 57,
+          "queries_total": 61,
+          "description": "93.4% of queries passed (score=10)"
+        },
+        "overall": {
+          "mean": 9.29143897996357,
+          "std": 1.7121497491693725,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 1098
+        }
+      },
+      "raw_benchmark_qed_output": {
+        "csv_file": "results/benchmark-qed/workspace/hybrid/results/reference_scores-generated_hybrid.csv",
+        "results_dir": "results/benchmark-qed/workspace/hybrid/results"
+      }
+    }
+  },
+  "timing_info": {
+    "vector": 72.98385538260142,
+    "cpg": 42.75944173733394,
+    "hybrid": 62.800052698453264
+  },
+  "summary": {
+    "approaches_evaluated": 2,
+    "approaches_failed": 1,
+    "tool_used": "benchmark-qed CLI",
+    "evaluation_method": "reference_based"
+  },
+  "timing_summary": {
+    "total_evaluation_time_minutes": 178.5433498183886,
+    "current_session_time_minutes": 178.55407425165177,
+    "approach_breakdown_minutes": {
+      "vector": 72.98385538260142,
+      "cpg": 42.75944173733394,
+      "hybrid": 62.800052698453264
+    },
+    "resumed_from_previous_sessions": false
+  }
+}

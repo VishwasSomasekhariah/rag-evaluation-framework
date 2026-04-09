@@ -1,0 +1,143 @@
+{
+  "metadata": {
+    "timestamp": "2025-10-23T14:29:24.934916",
+    "evaluation_type": "reference_based",
+    "framework": "benchmark_qed",
+    "tool_version": "CLI",
+    "total_scenarios": 61
+  },
+  "approach_results": {
+    "vector": {
+      "status": "success",
+      "dataset_size": 61,
+      "metrics": {
+        "factual_correctness": {
+          "success_rate": 83.60655737704919,
+          "queries_passed": 51,
+          "queries_total": 61,
+          "description": "83.6% of queries passed (score=10)"
+        },
+        "completeness": {
+          "mean": 7.939890710382513,
+          "std": 2.71053950276884,
+          "min": 1.0,
+          "max": 10.0,
+          "queries_total": 61,
+          "description": "Average score: 7.94/10"
+        },
+        "precision": {
+          "success_rate": 75.40983606557377,
+          "queries_passed": 46,
+          "queries_total": 61,
+          "description": "75.4% of queries passed (score=10)"
+        },
+        "overall": {
+          "mean": 8.14936247723133,
+          "std": 3.299487258523164,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 1098
+        }
+      },
+      "raw_benchmark_qed_output": {
+        "csv_file": "results/benchmark-qed/workspace/vector/results/reference_scores-generated_vector.csv",
+        "results_dir": "results/benchmark-qed/workspace/vector/results"
+      }
+    },
+    "cpg": {
+      "status": "success",
+      "dataset_size": 61,
+      "metrics": {
+        "factual_correctness": {
+          "success_rate": 80.32786885245902,
+          "queries_passed": 49,
+          "queries_total": 61,
+          "description": "80.3% of queries passed (score=10)"
+        },
+        "completeness": {
+          "mean": 6.96448087431694,
+          "std": 2.7083683905420615,
+          "min": 1.0,
+          "max": 10.0,
+          "queries_total": 61,
+          "description": "Average score: 6.96/10"
+        },
+        "precision": {
+          "success_rate": 75.40983606557377,
+          "queries_passed": 46,
+          "queries_total": 61,
+          "description": "75.4% of queries passed (score=10)"
+        },
+        "overall": {
+          "mean": 7.897085610200365,
+          "std": 3.2991927414062614,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 1098
+        }
+      },
+      "raw_benchmark_qed_output": {
+        "csv_file": "results/benchmark-qed/workspace/cpg/results/reference_scores-generated_cpg.csv",
+        "results_dir": "results/benchmark-qed/workspace/cpg/results"
+      }
+    },
+    "hybrid": {
+      "status": "success",
+      "dataset_size": 61,
+      "metrics": {
+        "factual_correctness": {
+          "success_rate": 81.9672131147541,
+          "queries_passed": 50,
+          "queries_total": 61,
+          "description": "82.0% of queries passed (score=10)"
+        },
+        "completeness": {
+          "mean": 7.475409836065575,
+          "std": 3.14622913994976,
+          "min": 1.0,
+          "max": 10.0,
+          "queries_total": 61,
+          "description": "Average score: 7.48/10"
+        },
+        "precision": {
+          "success_rate": 75.40983606557377,
+          "queries_passed": 46,
+          "queries_total": 61,
+          "description": "75.4% of queries passed (score=10)"
+        },
+        "overall": {
+          "mean": 8.033697632058288,
+          "std": 3.4054698831925334,
+          "min": 1.0,
+          "max": 10.0,
+          "count": 1098
+        }
+      },
+      "raw_benchmark_qed_output": {
+        "csv_file": "results/benchmark-qed/workspace/hybrid/results/reference_scores-generated_hybrid.csv",
+        "results_dir": "results/benchmark-qed/workspace/hybrid/results"
+      }
+    }
+  },
+  "timing_info": {
+    "vector": 16.867730430761974,
+    "cpg": 19.792560044924418,
+    "hybrid": 15.10390165646871
+  },
+  "summary": {
+    "approaches_evaluated": 3,
+    "approaches_failed": 0,
+    "tool_used": "benchmark-qed CLI",
+    "evaluation_method": "reference_based"
+  },
+  "timing_summary": {
+    "total_evaluation_time_minutes": 51.7641921321551,
+    "current_session_time_minutes": 51.78041671514511,
+    "approach_breakdown_minutes": {
+      "vector": 16.867730430761974,
+      "cpg": 19.792560044924418,
+      "hybrid": 15.10390165646871
+    },
+    "resumed_from_previous_sessions": false
+  }
+}
